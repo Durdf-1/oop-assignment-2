@@ -40,63 +40,6 @@ in the same package.
 
 ![UML class diagram](docs/uml-diagram.png)
 
-```mermaid
-classDiagram
-    Vehicle <|-- Car
-    Vehicle <|-- Motorcycle
-    Vehicle <|-- Truck
-    Vehicle *-- Engine : owns
-    Vehicle o-- Driver : assigned driver
-
-    class Vehicle {
-        <<abstract>>
-        -String brand
-        #int year
-        -Engine engine
-        -Driver driver
-        +startEngine() void
-        +stopEngine() void
-        +displayInfo() void
-        +setDriver(Driver) void
-        +displayDriverInfo() void
-    }
-
-    class Engine {
-        -boolean running
-        +start() void
-        +stop() void
-    }
-
-    class Car {
-        -int doors
-        -String fuelType
-        +startEngine() void
-        +stopEngine() void
-        +displayInfo() void
-    }
-
-    class Motorcycle {
-        -boolean hasSidecar
-        +startEngine() void
-        +stopEngine() void
-        +displayInfo() void
-    }
-
-    class Truck {
-        -double capacity
-        -int numAxles
-        +startEngine() void
-        +stopEngine() void
-        +displayInfo() void
-    }
-
-    class Driver {
-        -String name
-        -String licenseNumber
-        +displayDriverInfo() void
-    }
-```
-
 ## Project Files
 
 The repository contains these files:
