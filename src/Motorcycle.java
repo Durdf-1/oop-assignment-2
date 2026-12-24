@@ -1,16 +1,26 @@
-public class Motorcycle {
-    String brand;
-    int year;
-    boolean hasSidecar;
+public class Motorcycle extends Vehicle {
+    private boolean hasSidecar;
 
     public Motorcycle(String brand, int year, boolean hasSidecar) {
-        this.brand = brand;
-        this.year = year;
+        super(brand, year);
         this.hasSidecar = hasSidecar;
     }
 
+    @Override
+    public void startEngine() {
+        startVehicleEngine();
+        System.out.println("Motorcycle engine started.");
+    }
+
+    @Override
+    public void stopEngine() {
+        stopVehicleEngine();
+        System.out.println("Motorcycle engine stopped.");
+    }
+
+    @Override
     public void displayInfo() {
-        System.out.println("Motorcycle: " + brand + ", year: " + year
-                + ", has sidecar: " + hasSidecar);
+        super.displayInfo();
+        System.out.println("Type: Motorcycle, has sidecar: " + hasSidecar);
     }
 }

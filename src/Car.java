@@ -1,18 +1,28 @@
-public class Car {
-    String brand;
-    int year;
-    int doors;
-    String fuelType;
+public class Car extends Vehicle {
+    private int doors;
+    private String fuelType;
 
     public Car(String brand, int year, int doors, String fuelType) {
-        this.brand = brand;
-        this.year = year;
+        super(brand, year);
         this.doors = doors;
         this.fuelType = fuelType;
     }
 
+    @Override
+    public void startEngine() {
+        startVehicleEngine();
+        System.out.println("Car engine started.");
+    }
+
+    @Override
+    public void stopEngine() {
+        stopVehicleEngine();
+        System.out.println("Car engine stopped.");
+    }
+
+    @Override
     public void displayInfo() {
-        System.out.println("Car: " + brand + ", year: " + year
-                + ", doors: " + doors + ", fuel: " + fuelType);
+        super.displayInfo();
+        System.out.println("Type: Car, doors: " + doors + ", fuel: " + fuelType);
     }
 }
