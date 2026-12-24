@@ -11,19 +11,17 @@ public class Main {
         motorcycle.setDriver(dana);
         truck.setDriver(arman);
 
-        car.startEngine();
-        car.displayInfo();
-        car.stopEngine();
-        car.displayDriverInfo();
+        Vehicle[] vehicles = {car, motorcycle, truck};
 
-        motorcycle.startEngine();
-        motorcycle.displayInfo();
-        motorcycle.stopEngine();
-        motorcycle.displayDriverInfo();
-
-        truck.startEngine();
-        truck.displayInfo();
-        truck.stopEngine();
-        truck.displayDriverInfo();
+        for (Vehicle vehicle : vehicles) {
+            if (vehicle == null) {
+                continue;
+            }
+            vehicle.startEngine();
+            vehicle.displayInfo();
+            vehicle.stopEngine();
+            vehicle.displayDriverInfo();
+            System.out.println();
+        }
     }
 }
