@@ -122,35 +122,29 @@ main method.
 
 From the src folder, compile and run the program:
 
-```text
-javac *.java
-java Main
-```
+- javac *.java
+- java Main
 
 ## Program Output and Screenshots
 
 When running the program, the console prints the vehicle actions, details,
 and driver information:
 
-```text
-Car engine started.
-Brand: Toyota, year: 2022
-Type: Car, doors: 4, fuel: Petrol
-Car engine stopped.
-Driver: Arman Nurlanov, license: KZ-102938
-
-Motorcycle engine started.
-Brand: Honda, year: 2021
-Type: Motorcycle, has sidecar: false
-Motorcycle engine stopped.
-Driver: Dana Sarsen, license: KZ-564731
-
-Truck engine started.
-Brand: Volvo, year: 2020
-Type: Truck, capacity: 18.5 tons, axles: 3
-Truck engine stopped.
-Driver: Arman Nurlanov, license: KZ-102938
-```
+- Car engine started.
+- Brand: Toyota, year: 2022
+- Type: Car, doors: 4, fuel: Petrol
+- Car engine stopped.
+- Driver: Arman Nurlanov, license: KZ-102938
+- Motorcycle engine started.
+- Brand: Honda, year: 2021
+- Type: Motorcycle, has sidecar: false
+- Motorcycle engine stopped.
+- Driver: Dana Sarsen, license: KZ-564731
+- Truck engine started.
+- Brand: Volvo, year: 2020
+- Type: Truck, capacity: 18.5 tons, axles: 3
+- Truck engine stopped.
+- Driver: Arman Nurlanov, license: KZ-102938
 
 ![Console output](docs/screenshots/output.png)
 
